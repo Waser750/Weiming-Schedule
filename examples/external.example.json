@@ -1,0 +1,9 @@
+{
+  "enabled": false,
+  "sources": [],
+  "interval": 60,
+  "batch_size": 500,
+  "ocr": false,
+  "qr": false,
+  "documents": false
+}

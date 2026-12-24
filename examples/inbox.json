@@ -1,0 +1,36 @@
+[
+  {
+    "id": "lab-log",
+    "source": "teaching",
+    "title": "微型生态观察记录",
+    "desc": "整理两组观察数据，截止日期待确认。",
+    "label": "自然观察入门",
+    "tags": [
+      "作业"
+    ],
+    "files": [
+      "brief.txt"
+    ]
+  },
+  {
+    "id": "lab-reminder",
+    "source": "wechat",
+    "title": "微型生态观察记录提交提醒",
+    "desc": "同一份观察记录需要包含图表和讨论。",
+    "label": "自然观察讨论组",
+    "tags": [
+      "作业"
+    ]
+  },
+  {
+    "id": "studio",
+    "source": "mail",
+    "title": "版画工作坊报名",
+    "desc": "开放体验名额，报名时间另行通知。",
+    "tags": [
+      "活动",
+      "报名"
+    ],
+    "label": "校园艺术中心"
+  }
+]

@@ -1,0 +1,1 @@
+"""Weiming Schedule local application."""

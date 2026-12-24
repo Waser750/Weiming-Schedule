@@ -1,0 +1,22 @@
+{
+  "status": "ok",
+  "items": [
+    {
+      "key": "sample-course-practice",
+      "course": "演示课 · 城市观察",
+      "kind": "assignment",
+      "title": "记录一条步行路线",
+      "body": "在一页图纸上标明沿途三个有趣的空间，附简短观察笔记。此条为虚构样例。",
+      "due_raw": "截止日期 2032年4月16日 下午 3:30",
+      "submission": "submission_form",
+      "documents": [{"name": "观察笔记示例.pdf"}]
+    },
+    {
+      "key": "sample-course-news",
+      "course": "演示课 · 城市观察",
+      "kind": "announcement",
+      "title": "户外课遇雨改期",
+      "body": "下次集合时间另行通知。此条为虚构样例。"
+    }
+  ]
+}
